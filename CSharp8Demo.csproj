@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- We're showcasing C# 8 features; compiling on a modern SDK is fine. -->
+    <!-- If you want to force the compiler to C# 8, uncomment: -->
+    <!-- <LangVersion>8.0</LangVersion> -->
+  </PropertyGroup>
+</Project>
