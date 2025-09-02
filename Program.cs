@@ -8,6 +8,7 @@ namespace CSharp8Demos
     {
         static async Task Main()
         {
+
             while (true)
             {
                 Console.WriteLine("=== C# 8 Demo Menu ===");
